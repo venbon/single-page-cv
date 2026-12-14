@@ -1,0 +1,154 @@
+
+/* ========================================
+   1. GENERAL RESET
+======================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ========================================
+   2. BODY
+======================================== */
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f4f4;
+    color: #222;
+    line-height: 1.5;
+    padding: 30px 15px;
+}
+
+/* ========================================
+   3. HEADER
+======================================== */
+
+body > header {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 40px 40px 20px;
+    background-color: #fff;
+    border-top: 2px solid #222;
+}
+
+header h1 {
+    font-size: 28px;
+    margin-bottom: 5px;
+}
+
+header p {
+    font-size: 14px;
+    color: #36845d;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+/* ========================================
+   4. MAIN CONTENT
+======================================== */
+
+main {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 0 40px 30px;
+    background-color: #fff;
+}
+
+/* ========================================
+   5. SECTIONS
+======================================== */
+
+section {
+    margin-bottom: 25px;
+}
+
+section h2 {
+    font-size: 17px;
+    color: #36845d;
+    margin-bottom: 12px;
+}
+
+section h3 {
+    font-size: 14px;
+    color: #337ca8;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+/* ========================================
+   6. TEXT
+======================================== */
+
+section p {
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+li {
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+ul {
+    padding-left: 20px;
+    margin: 8px 0 12px;
+}
+
+/* ========================================
+   7. LINKS
+======================================== */
+
+a {
+    color: #337ca8;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* ========================================
+   8. FOOTER
+======================================== */
+
+footer {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 25px 40px;
+    background-color: #fff;
+    border-bottom: 2px solid #222;
+}
+
+footer p {
+    font-size: 11px;
+    color: #777;
+}
+
+/* ========================================
+   9. RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px 10px;
+    }
+
+    body > header {
+        padding: 25px 20px 15px;
+    }
+
+    main {
+        padding: 0 20px 25px;
+    }
+
+    footer {
+        padding: 20px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}
