@@ -18,4 +18,4 @@ https://github.com/venbon/single-page-cv
 Raven Panganiban
 
 ## Live Project
-[View My CV Website](https://venbon.github.io/single-page-cv/)ps://venbon.github.io/single-p
+[View My CV Website](https://venbon.github.io/single-page-cv/)
